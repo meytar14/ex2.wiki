@@ -1,1 +1,1 @@
-Welcome to the ex2 wiki!
+# Welcome to the ex2 wiki!
